@@ -26,7 +26,7 @@ I am always glad to hear from people working on evaluation, alignment, or multim
 
 <div class="callout">
   <i class="fas fa-graduation-cap" aria-hidden="true"></i>
-  <span>I am looking for <strong>Ph.D. positions starting Fall 2027</strong>. Feel free to <a href="mailto:vmanoran@cs.unc.edu">reach out</a>!</span>
+  <span>I am looking for <strong>Ph.D. positions starting Fall 2027</strong>.</span>
 </div>
 
 ## Recent News
