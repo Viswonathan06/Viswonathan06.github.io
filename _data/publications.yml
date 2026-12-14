@@ -5,6 +5,25 @@
 # venue:    short label shown as a badge; highlight adds a second badge (e.g. "Oral")
 # links:    any of paper, code, project, video; a button is shown only for links that are set
 
+- title: "Moving Without Meaning: Benchmarking Semantic Expressiveness in Co-Speech Gesture Generation"
+  image: 2026-moving-without-meaning.png
+  authors:
+    - name: Viswonathan Manoranjan
+      me: true
+    - name: Haolan Xu
+    - name: Jie Zhu
+    - name: Yifei Huang
+    - name: Keli Cheng
+    - name: Lei Wang
+    - name: Ning Bi
+    - name: Xiaoming Liu
+      url: https://cs.unc.edu/person/xiaoming-liu/
+  venue: arXiv Preprint 2026
+  links:
+    project: https://moving-without-meaning.github.io/
+    code: https://github.com/moving-without-meaning/moving-without-meaning-code
+    paper: https://arxiv.org/abs/2612.09722
+
 - title: "The Patient Is Always Right? Evaluating Sycophancy in Medical Diagnosis with Graded Patient Beliefs"
   image: 2026-patient-sycophancy.png
   authors:

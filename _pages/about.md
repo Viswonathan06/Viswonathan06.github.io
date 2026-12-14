@@ -35,8 +35,13 @@ I am always glad to hear from people working on evaluation, alignment, or multim
 <div class="news-box">
 
   <div class="news-item">
+    <div class="news-date">Dec 2026</div>
+    <div class="news-content"><span class="news-new">NEW!</span> Preprint <a href="https://arxiv.org/abs/2612.09722">Moving Without Meaning: Benchmarking Semantic Expressiveness in Co-Speech Gesture Generation</a> posted on arXiv, from my thesis work with Prof. Xiaoming Liu. See the <a href="https://moving-without-meaning.github.io/">project page</a>!</div>
+  </div>
+
+  <div class="news-item">
     <div class="news-date">Oct 2026</div>
-    <div class="news-content"><span class="news-new">NEW!</span> Preprint <a href="https://arxiv.org/abs/2610.34013">The Patient Is Always Right? Evaluating Sycophancy in Medical Diagnosis with Graded Patient Beliefs</a> posted on arXiv, from my visiting work at UT Austin with Prof. Desmond Ong!</div>
+    <div class="news-content">Preprint <a href="https://arxiv.org/abs/2610.34013">The Patient Is Always Right? Evaluating Sycophancy in Medical Diagnosis with Graded Patient Beliefs</a> posted on arXiv, from my visiting work at UT Austin with Prof. Desmond Ong!</div>
   </div>
 
   <div class="news-item">
@@ -47,6 +52,11 @@ I am always glad to hear from people working on evaluation, alignment, or multim
   <div class="news-item">
     <div class="news-date">Aug 2026</div>
     <div class="news-content">Serving as Teaching Assistant for <a href="https://ils.unc.edu/~wangyue/teaching.html">INLS 509-001: Information Retrieval</a> (Fall 2026) at UNC Chapel Hill, taught by <a href="https://ils.unc.edu/~wangyue/">Yue "Ray" Wang</a>!</div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">Aug 2026</div>
+    <div class="news-content">Started my Master's thesis with <a href="https://cs.unc.edu/person/xiaoming-liu/">Prof. Xiaoming Liu</a>'s <a href="http://cvlab.cse.msu.edu/">Computer Vision Lab</a>!</div>
   </div>
 
   <div class="news-item">
@@ -76,7 +86,7 @@ I am always glad to hear from people working on evaluation, alignment, or multim
 
   <div class="news-item">
     <div class="news-date">Aug 2025</div>
-    <div class="news-content">Joined <strong>UNC Chapel Hill</strong> as an M.S. CS student and started working with Prof. Neil Gaikwad's lab on AI governance and multi-agent systems!</div>
+    <div class="news-content">Joined <strong>UNC Chapel Hill</strong> as an M.S. CS student!</div>
   </div>
 
   <div class="news-item">
