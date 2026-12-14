@@ -16,7 +16,7 @@ redirect_from:
   <p class="about-photo__loc">Chapel Hill, NC</p>
 </div>
 
-I am a Master's student in Computer Science at the [University of North Carolina at Chapel Hill](https://cs.unc.edu/). I work on multimodal models of human behavior, including gesture, affect, and personality, with a focus on whether these models represent people faithfully or only plausibly. My thesis research is with [Prof. Xiaoming Liu](https://cs.unc.edu/person/xiaoming-liu/) ([Computer Vision Lab](http://cvlab.cse.msu.edu/)) on semantic evaluation of co-speech gesture generation.
+I am a Master's student in Computer Science at the [University of North Carolina at Chapel Hill](https://cs.unc.edu/). I work on multimodal models of human behavior, including gesture, affect, and personality, with a focus on whether these models represent people faithfully or only plausibly. My thesis research is with [Prof. Xiaoming Liu](https://cs.unc.edu/person/xiaoming-liu/) ([Computer Vision Lab](https://cvlab.cs.unc.edu/)) on semantic evaluation of co-speech gesture generation.
 
 I am also a Visiting Scholar at the [University of Texas at Austin](https://www.utexas.edu/) for Summer 2026, working with [Prof. Desmond Ong](https://cascoglab.psy.utexas.edu/desmond/) on diagnostic sycophancy in clinical LLMs.
 
@@ -56,7 +56,7 @@ I am always glad to hear from people working on evaluation, alignment, or multim
 
   <div class="news-item">
     <div class="news-date">Aug 2026</div>
-    <div class="news-content">Started my Master's thesis with <a href="https://cs.unc.edu/person/xiaoming-liu/">Prof. Xiaoming Liu</a>'s <a href="http://cvlab.cse.msu.edu/">Computer Vision Lab</a>!</div>
+    <div class="news-content">Started my Master's thesis with <a href="https://cs.unc.edu/person/xiaoming-liu/">Prof. Xiaoming Liu</a>'s <a href="https://cvlab.cs.unc.edu/">Computer Vision Lab</a>!</div>
   </div>
 
   <div class="news-item">
